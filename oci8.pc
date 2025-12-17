@@ -1,9 +1,9 @@
-prefix=/usr
-includedir=${prefix}/include/oracle/12.2/client64
-libdir=${prefix}/lib/oracle/12.2/client64/lib
+prefix=/u01/obclient
+includedir=/u01/obclient/include
+libdir=/u01/obclient/lib
 
 Name: oci8
 Description: Oracle Instant Client
 Version: 12.2
 Cflags: -I${includedir}
-Libs: -L${libdir} -lclntsh
+Libs: -L${libdir} -lobci
